@@ -1,0 +1,532 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body><title>Kit de marca MANADA</title>
+<meta name="claude:search" content="Kit de marca de MANADA para descargar logos, stickers y frases. Logo principal, apilado, isologo, wordmark y huella en cada color de la paleta; logos de las disciplinas RAZA, PDM, Cuerpo presente y HKB en negro y blanco; stickers; frases para copiar; paleta con HEX y RGB que se copia con un clic; área de seguridad, tamaños mínimos, usos incorrectos, tipografía y templates 2026 en JPG o ZIP.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work: a brand kit people come back to for files
+   IDEA the MANADA manual's spreads, cut down to the part that hands out files
+   PICTURE the principal logo, huge, crema on negro, opening the page
+   COLOUR #FAFAFA neutral ground (the user asked to move off crema), negro ink, rojo tierra for actions, the palette as full fields
+   TYPE brand sans stack (PP Neue Montreal if installed, else system sans)
+   LAYOUT laptop: logo band, then cards in 2-3 columns; phone: one column, logo first */
+:root{color-scheme:light;--bg:#FAFAFA;--alt:#F0F0EE;--crema:#EEE8DF;--negro:#05090A;--rojo:#773B31;--musgo:#556355;--arena:#D9D4CA;--azul:#001524;--line:rgba(5,9,10,.14);--soft:rgba(5,9,10,.62)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--negro);font:16px/1.55 "PP Neue Montreal",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:10px}
+h3{font-size:20px;letter-spacing:-.01em}
+.lede{max-width:62ch;color:var(--soft);margin:0 0 28px}
+.hero{background:var(--negro);color:var(--crema);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:clamp(40px,8vw,110px)}
+.top img{height:30px;width:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.top nav a{text-decoration:none;opacity:.8}
+.top nav a:hover{opacity:1;text-decoration:underline}
+.hero-logo{width:100%;height:auto;display:block}
+.hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;margin-top:clamp(32px,6vw,72px);border-top:1px solid rgba(238,232,223,.22);padding-top:24px}
+.hero-foot h1{font-size:clamp(32px,4vw,52px)}
+.hero-foot p{margin:10px 0 0;max-width:56ch;color:rgba(238,232,223,.75)}
+.zips{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid currentColor;text-decoration:none;font-size:15px;font-weight:500;cursor:pointer;background:none;color:inherit;white-space:nowrap}
+.btn.solid{background:var(--crema);color:var(--negro);border-color:var(--crema)}
+.btn:hover{background:var(--rojo);border-color:var(--rojo);color:var(--crema)}
+.btn:focus-visible,.chip:focus-visible,.sw:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.btn small{opacity:.7;font-weight:400}
+.btn[disabled]{opacity:.7;cursor:progress}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card.wide{grid-column:1/-1}
+.prev{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:clamp(24px,4vw,44px);height:260px;transition:background .25s}
+.card.wide .prev{height:300px}
+.prev img{width:100%;height:100%;min-height:0;object-fit:contain;display:block}
+.card.wide .prev img{max-width:780px}
+.grid.four .prev{height:180px}
+.body{padding:18px 20px 20px;display:grid;gap:12px;flex:1;align-content:start}
+.body p{margin:0;color:var(--soft);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:5px 11px 5px 6px;border:1px solid var(--line);border-radius:999px;background:none;font:inherit;font-size:14px;cursor:pointer;color:var(--negro)}
+.chip i{width:20px;height:20px;border-radius:50%;border:1px solid rgba(5,9,10,.25)}
+.chip[aria-pressed=true]{border-color:var(--negro);box-shadow:inset 0 0 0 1px var(--negro)}
+.dl{display:flex;flex-wrap:wrap;gap:8px}
+.dl .btn{min-height:40px;padding:8px 14px;font-size:14px}
+.meta{font-size:13px;color:var(--soft)}
+.palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.sw{all:unset;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;min-height:190px;padding:16px;font-size:14px;line-height:1.4}
+.sw b{font-size:19px;letter-spacing:-.01em}
+.sw span{font-variant-numeric:tabular-nums}
+.sw em{font-style:normal;font-size:13px;opacity:.75}
+.palette.sec .sw{min-height:120px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px}
+.panel>p{color:var(--soft);font-size:15px;margin:8px 0 18px}
+.safe{position:relative;border:1.5px dashed var(--rojo);padding:10.9%;background:repeating-linear-gradient(45deg,rgba(119,59,49,.07) 0 6px,transparent 6px 12px)}
+.safe img{display:block;width:100%;height:auto;background:var(--crema);outline:1px solid rgba(119,59,49,.35)}
+.safe .u{position:absolute;top:0;left:0;width:10.9%;aspect-ratio:1;display:grid;place-items:center;color:var(--rojo);font-weight:700;font-size:clamp(12px,1.6vw,18px);border-right:1px solid var(--rojo);border-bottom:1px solid var(--rojo)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--soft)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.combo{border-radius:6px;padding:18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.combo img{height:72px;width:auto;align-self:flex-start}
+.combo div{font-size:13px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.combo i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:5px}
+.wrong{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wrong figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.wrong .stage{position:relative;height:140px;display:grid;place-items:center;background:var(--crema);overflow:hidden}
+.wrong .stage img{width:62%;height:auto}
+.wrong .stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--rojo) calc(50% - 1px),var(--rojo) calc(50% + 1px),transparent calc(50% + 1px))}
+.wrong figcaption{padding:10px 12px;font-size:14px}
+.photo{position:relative;border-radius:6px;overflow:hidden;min-height:360px;background:#333}
+.photo>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.8) brightness(.7)}
+.photo .lg{position:absolute;left:8%;right:8%;bottom:9%;width:84%;height:auto}
+.type{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.type .panel b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1;margin:6px 0 10px}
+.type .panel span{display:block;font-size:14px;color:var(--soft)}.type .panel span.tag{display:inline-block;color:var(--negro)}
+.tag{display:inline-block;font-size:13px;padding:2px 9px;border-radius:999px;background:var(--arena)}
+footer{background:var(--negro);color:var(--crema)}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer h3{margin-bottom:8px}
+footer p{margin:0;color:rgba(238,232,223,.72);font-size:15px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--negro);color:var(--crema);padding:12px 18px;border-radius:8px;font-size:15px;max-width:min(92vw,520px);box-shadow:0 6px 24px rgba(0,0,0,.25);z-index:9}
+.toast a{color:var(--crema)}
+.alt{background:var(--alt)}
+.filenote{background:var(--rojo);color:var(--crema);padding:14px max(5vw,16px);font-size:15px}
+.filenote code{font-size:14px}
+.concept{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.statement{font-size:clamp(26px,3.3vw,44px);line-height:1.12;letter-spacing:-.02em;font-weight:500;margin:0 0 22px;text-wrap:balance}
+.statement em{font-style:normal;color:var(--rojo)}
+.concept p.c{margin:0 0 14px;color:var(--soft);max-width:60ch}
+.kicker{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:14px}
+.huella{background:var(--negro);border-radius:6px;display:grid;place-items:center;aspect-ratio:4/5;padding:14%}
+.huella img{width:100%;height:100%;object-fit:contain}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(32px,5vw,56px)}
+.pillars .panel b{display:block;font-size:20px;margin-bottom:6px}
+.pillars .panel span{display:block;color:var(--soft);font-size:15px}
+.pals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pal{border-radius:6px;padding:20px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.pal img{height:64px;width:auto;align-self:flex-start}
+.pal h4{margin:0;font-size:19px;letter-spacing:-.01em}
+.pal p{margin:4px 0 10px;font-size:14px;opacity:.85}
+.pal ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.pal li button i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:5px;box-shadow:0 0 0 1px rgba(127,127,127,.45)}
+.tplhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;align-items:center;margin-bottom:28px}
+.btn.solid.dark{background:var(--negro);color:var(--crema);border-color:var(--negro)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;position:sticky;top:0;z-index:2;padding:10px 0;background:var(--alt)}
+.cats a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px;background:#fff}
+.cats a span{color:var(--soft);font-variant-numeric:tabular-nums}
+.cats a:hover{border-color:var(--negro)}
+.tcat{scroll-margin-top:70px;padding-top:28px}
+.tcat>h3{font-size:clamp(24px,2.6vw,30px);margin:0 0 4px}
+.tcat>p{margin:0 0 16px;color:var(--soft)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tcard .prev{height:400px;background:#E6E6E3;padding:22px}
+.tcard .prev img{border-radius:3px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.fmt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.note{font-size:14px;color:var(--soft);margin:18px 0 0;max-width:70ch}
+.scroll{overflow-x:auto}
+.classes td:first-child{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;white-space:nowrap}
+.classes td:last-child{color:var(--soft)}
+.stk .prev{height:300px;background:var(--negro)}
+.sw .cp,.pal li button .cp{display:inline-flex;align-items:center;gap:5px;font-size:12px;opacity:.75}
+.sw:hover .cp{opacity:1;text-decoration:underline}
+.pal li button{all:unset;cursor:pointer;display:inline-flex;align-items:center;border-radius:4px}
+.pal li button:hover{text-decoration:underline}
+.pal li button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.palette.raza{grid-template-columns:repeat(5,minmax(0,1fr))}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.quote{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:190px;padding:24px;border-radius:6px;background:#fff;border:1px solid var(--line)}
+.quote:hover{border-color:var(--negro)}
+.quote:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.quote q{quotes:none;font-size:clamp(24px,2.6vw,34px);line-height:1.12;letter-spacing:-.02em;font-weight:500;text-wrap:balance}
+.quote.dark{background:var(--negro);color:var(--crema);border-color:var(--negro)}
+.quote.musgo{background:var(--musgo);color:var(--crema);border-color:var(--musgo)}
+.quote.fuego{background:var(--rojo);color:var(--crema);border-color:var(--rojo)}
+.quote.upper q{text-transform:uppercase}
+.quote span{display:flex;justify-content:space-between;gap:12px;font-size:13px;opacity:.75}
+@media(max-width:900px){.concept{grid-template-columns:minmax(0,1fr)}.huella{aspect-ratio:16/10;padding:8%}.pillars,.pals,.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.tplhead{grid-template-columns:minmax(0,1fr)}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.palette{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.type,footer .cols{grid-template-columns:minmax(0,1fr)}.combos,.wrong{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.quotes{grid-template-columns:minmax(0,1fr)}.palette.raza{grid-template-columns:repeat(2,minmax(0,1fr))}.stk .prev{height:220px}.huella{aspect-ratio:auto;height:300px;padding:28px}.pillars,.pals{grid-template-columns:minmax(0,1fr)}.tgrid{grid-template-columns:minmax(0,1fr)}.tcard .prev{height:360px}.cats{position:static}.grid,.grid.four{grid-template-columns:minmax(0,1fr)}.hero-foot{grid-template-columns:minmax(0,1fr)}.top nav{font-size:14px}.sw{min-height:150px}.card.wide .prev{height:200px}.prev{height:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.prev{transition:none}}
+</style>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <img src="assets/manada/isologo/manada-isologo-crema.svg" alt="MANADA">
+      <nav aria-label="Secciones"><a href="#concepto">Concepto</a><a href="#logos">Logos</a><a href="#disciplinas">Disciplinas</a><a href="#color">Color</a><a href="#uso">Uso</a><a href="#stickers">Stickers</a><a href="#frases">Frases</a><a href="#templates">Templates</a><a href="#tipografia">Tipografía</a></nav>
+    </div>
+    <img class="hero-logo" src="assets/manada/principal/manada-principal-crema.svg" alt="Logo principal de MANADA: huella, MANADA y Disciplinas conectadas">
+    <div class="hero-foot">
+      <div>
+        <h1>Kit de marca</h1>
+        <p>Todos los logos de MANADA y de sus disciplinas, listos para bajar en SVG, PNG y JPG, con los colores y las reglas básicas de uso.</p>
+      </div>
+      <div class="zips">
+        <button type="button" class="btn solid" data-zip="manada">Todos los logos MANADA <small>ZIP · {{manada}}</small></button>
+        <button type="button" class="btn" data-zip="disciplinas">Todas las disciplinas <small>ZIP · {{disciplinas}}</small></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="filenote" id="filenote" hidden><div class="wrap"><b>Abriste el kit desde tu computadora.</b> Así el navegador no deja usar los botones de descarga: los archivos ya están en la carpeta <code>assets</code>, ordenados igual que en esta página. Para que los botones funcionen, subí la carpeta completa a un hosting.</div></div>
+<main>
+<section class="band" id="concepto">
+  <div class="wrap">
+    <div class="concept">
+      <div>
+        <span class="kicker">Concepto</span>
+        <p class="statement">Generamos la comunidad de movimiento más comprometida de Buenos Aires.</p>
+        <p class="c">Confiamos en el poder del aprendizaje consciente y el entrenamiento en comunidad como herramientas para lograr un desarrollo personal significativo. Nuestro espacio se dedica a unir a instructores y estudiantes en un entorno que valora la conexión, el respeto y el compromiso.</p>
+        <h3 style="margin:30px 0 8px">La huella</h3>
+        <p class="c">La huella refleja una comunidad en la que cada integrante es único, pero sus pasos convergen hacia un desarrollo común, personal y colectivo. Su forma y líneas evocan continuidad, pertenencia y lo orgánico del movimiento.</p>
+        <p class="c">Este concepto conecta cuerpo, entorno y un aprendizaje que deja una marca duradera: <strong style="color:var(--negro)">la huella de manada</strong>.</p>
+      </div>
+      <div class="huella"><img src="assets/manada/huella/manada-huella-crema.svg" alt="La huella de MANADA en crema sobre negro"></div>
+    </div>
+    <div class="pillars">
+      <div class="panel"><b>Conexión</b><span>Instructores y estudiantes en un mismo espacio, aprendiendo juntos.</span></div>
+      <div class="panel"><b>Respeto</b><span>Una marca sobria: pocos colores de la tierra, mucho aire y fotos en tonos bajos.</span></div>
+      <div class="panel"><b>Compromiso</b><span>El mismo logo, los mismos colores y las mismas reglas en cada pieza, para que la marca se reconozca siempre.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="logos">
+  <div class="wrap">
+    <h2>Logo MANADA</h2>
+    <p class="lede">El logo se construye sobre PP Neue Montreal, con la «a» de Pilowlava, más orgánica y de formas circulares. Hay 4 versiones en 7 colores: elegí el color y bajá el formato. SVG para imprenta y web (escala sin perder calidad), PNG con fondo transparente a 2400 px y JPG con fondo de la marca.</p>
+    <div class="grid" id="manada"></div>
+  </div>
+</section>
+
+<section class="band" id="disciplinas">
+  <div class="wrap">
+    <h2>Disciplinas</h2>
+    <p class="lede">Los logos de las disciplinas van en negro. Sobre fondos oscuros o fotos, en blanco.</p>
+    <div class="grid four" id="subs"></div>
+  </div>
+</section>
+
+<section class="band alt" id="color">
+  <div class="wrap">
+    <h2>Color</h2>
+    <p class="lede">La paleta que usan hoy el sitio y los templates 2026. Tocá cualquier color para copiar su HEX.</p>
+    <div class="palette" id="main-pal"></div>
+    <h3 style="margin:28px 0 12px">Complementarios</h3>
+    <div class="palette sec" id="sec-pal"></div>
+    <h3 style="margin:36px 0 6px">Paletas</h3>
+    <p class="lede" style="margin-bottom:18px">Cada pieza usa una sola paleta. Cada una define el fondo, el texto, el acento y el tono suave; el logo va en el color del texto.</p>
+    <div class="pals" id="pals"></div>
+    <h3 style="margin:36px 0 6px">Paleta RAZA</h3>
+    <p class="lede" style="margin-bottom:18px">Los colores de las piezas de RAZA, tomados del archivo de stickers de MANADA.</p>
+    <div class="palette sec raza" id="raza-pal"></div>
+  </div>
+</section>
+
+<section class="band" id="uso">
+  <div class="wrap">
+    <h2>Uso</h2>
+    <p class="lede">Lo esencial del manual de marca para que el logo se vea siempre igual.</p>
+    <div class="two">
+      <div class="panel">
+        <h3>Área de seguridad</h3>
+        <p>Alrededor del logo dejá libre, como mínimo, el ancho de la «a» de MANADA. Ningún texto ni imagen entra en esa zona.</p>
+        <div class="safe"><span class="u" aria-hidden="true">a</span><img src="assets/manada/principal/manada-principal-negro.svg" alt="Logo principal con su área de seguridad marcada"></div>
+      </div>
+      <div class="panel">
+        <h3>Tamaño mínimo</h3>
+        <p>Por debajo de estos anchos la huella y la bajada dejan de leerse. En piezas digitales, si el logo mide menos de 400 px de ancho usá el Wordmark o el Isologo, así la bajada no queda ilegible.</p>
+        <div class="scroll"><table>
+          <thead><tr><th>Versión</th><th>Digital</th><th>Impreso</th></tr></thead>
+          <tbody><tr><td>Principal</td><td class="n">200 px</td><td class="n">3 cm</td></tr><tr><td>Apilado</td><td class="n">120 px</td><td class="n">2 cm</td></tr><tr><td>Isologo</td><td class="n">90 px</td><td class="n">1,5 cm</td></tr></tbody>
+        </table></div>
+      </div>
+    </div>
+
+    <h3 style="margin:36px 0 12px">Usos incorrectos</h3>
+    <div class="wrong" id="wrong"></div>
+
+    <div class="two" style="margin-top:36px;align-items:stretch">
+      <div class="panel">
+        <h3>Sobre imagen</h3>
+        <p>Usá fotos en blanco y negro, de bajo contraste, y el logo en blanco o crema donde la foto esté más tranquila. Si la foto es muy cargada, bajale el brillo antes de poner el logo.</p>
+        <p style="margin:0">Las fotos tienen que ser del espacio y de la comunidad de MANADA.</p>
+      </div>
+      <div class="photo"><img src="assets/img/sala-1.jpg" alt="Sala 1 de MANADA en blanco y negro"><img class="lg" src="assets/manada/principal/manada-principal-blanco.svg" alt="Logo en blanco sobre la foto"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="templates">
+  <div class="wrap">
+    <h2>Templates</h2>
+    <p class="lede">Los templates 2026 para redes, agrupados por tipo de pieza y en las 6 paletas. El gris marca dónde va la foto y las líneas punteadas son las guías: márgenes, zona de Instagram y recorte del perfil.</p>
+    <div class="tplhead">
+      <div class="zips">
+        <button type="button" class="btn solid dark" data-zip="templates" data-name="manada-templates-2026.zip">Todas las vistas previas <small>ZIP · {{templates}}</small></button>
+      </div>
+      <p class="note" style="margin:0">Las imágenes son vistas previas de baja resolución, para tener de referencia cómo se arma cada pieza.</p>
+    </div>
+    <nav class="cats" aria-label="Categorías de templates" id="cats"></nav>
+    <div id="tcats"></div>
+  </div>
+</section>
+
+<section class="band" id="stickers">
+  <div class="wrap">
+    <h2>Stickers</h2>
+    <p class="lede">Los stickers de MANADA, con su borde blanco de troquel. SVG para imprimir y PNG con fondo transparente para redes.</p>
+    <div class="grid" id="stk"></div>
+  </div>
+</section>
+
+<section class="band alt" id="frases">
+  <div class="wrap">
+    <h2>Frases</h2>
+    <p class="lede">Frases de la marca para piezas y redes. Tocá una para copiarla.</p>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<section class="band" id="tipografia">
+  <div class="wrap">
+    <h2>Tipografía</h2>
+    <p class="lede">Son tipografías con licencia: no vienen en este kit. Esta página usa la fuente de tu sistema si no las tenés instaladas.</p>
+    <div class="type">
+      <div class="panel"><span class="tag">Textos y logo</span><b>PP Neue Montreal</b><span>Book, Medium y Bold. Es la base del logo y de todos los textos.</span></div>
+      <div class="panel"><span class="tag">La «a» del logo</span><b>Pilowlava</b><span>Solo para la «a» de MANADA. No se usa en textos.</span></div>
+      <div class="panel"><span class="tag">Talleres y eventos</span><b>Clash Display</b><span>Títulos de talleres y eventos, en mayúsculas. Light, Regular y Medium.</span></div>
+      <div class="panel"><span class="tag">Datos</span><b>DM Mono</b><span>Fechas, horarios y numeración, en mayúsculas.</span></div>
+      <div class="panel"><span class="tag">Editorial</span><b>Instrument Serif</b><span>Frases editoriales, en redonda o itálica.</span></div>
+      <div class="panel"><span class="tag">A mano</span><b>Segoe Script</b><span>Frases cortas escritas a mano sobre fotos.</span></div>
+    </div>
+    <h3 style="margin:36px 0 12px">Estilos de los templates</h3>
+    <p class="lede" style="margin-bottom:12px">Tamaños en px sobre una pieza de 1080 × 1350.</p>
+    <div class="panel scroll"><table class="classes">
+      <thead><tr><th>Estilo</th><th>Tipografía</th><th>Tamaño</th><th>Uso</th></tr></thead>
+      <tbody id="classes"></tbody>
+    </table></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap cols">
+    <div><h3>SVG</h3><p>Vectorial. Para imprenta, cartelería, web y para editar en Figma o Illustrator.</p></div>
+    <div><h3>PNG</h3><p>Fondo transparente, 2400 px del lado más largo. Para presentaciones, redes y documentos.</p></div>
+    <div><h3>JPG</h3><p>Con fondo de la marca y margen. Para cuando una plataforma no acepta transparencia.</p></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="assets/js/jszip.min.js"></script>
+<script>
+{
+const SIZES = {"stickers/sticker-disciplinas-conectadas.svg":34439,"stickers/sticker-manada-personajes.svg":100135,"stickers/sticker-disciplinas-conectadas.png":243974,"stickers/sticker-manada-personajes.png":532032,"disciplinas/pdm/pdm-blanco.png":145396,"disciplinas/pdm/pdm-negro.svg":5797,"disciplinas/pdm/pdm-negro.png":165236,"disciplinas/pdm/pdm-blanco.svg":5797,"disciplinas/pdm/pdm-negro.jpg":136743,"disciplinas/pdm/pdm-blanco.jpg":131747,"disciplinas/cuerpo-presente/cuerpo-presente-negro.png":266290,"disciplinas/cuerpo-presente/cuerpo-presente-negro.jpg":205126,"disciplinas/cuerpo-presente/cuerpo-presente-blanco.jpg":198723,"disciplinas/cuerpo-presente/cuerpo-presente-blanco.svg":19781,"disciplinas/cuerpo-presente/cuerpo-presente-blanco.png":231445,"disciplinas/cuerpo-presente/cuerpo-presente-negro.svg":19781,"disciplinas/hkb/hkb-blanco.svg":3117,"disciplinas/hkb/hkb-negro.png":127391,"disciplinas/hkb/hkb-negro.jpg":91901,"disciplinas/hkb/hkb-blanco.jpg":89005,"disciplinas/hkb/hkb-negro.svg":3117,"disciplinas/hkb/hkb-blanco.png":112552,"disciplinas/raza/raza-negro.jpg":156662,"disciplinas/raza/raza-blanco.svg":12728,"disciplinas/raza/raza-blanco.jpg":152236,"disciplinas/raza/raza-negro.svg":12728,"disciplinas/raza/raza-blanco.png":203296,"disciplinas/raza/raza-negro.png":232990,"templates/foto-titular-post/manada-foto-titular-post-azul-noche.jpg":48807,"templates/foto-titular-post/manada-foto-titular-post-bruma.jpg":45755,"templates/foto-titular-post/manada-foto-titular-post-fuego.jpg":48869,"templates/foto-titular-post/manada-foto-titular-post-tierra.jpg":47948,"templates/foto-titular-post/manada-foto-titular-post-musgo.jpg":45615,"templates/foto-titular-post/manada-foto-titular-post-noche.jpg":44066,"templates/foto-titular-story/manada-foto-titular-story-azul-noche.jpg":53625,"templates/foto-titular-story/manada-foto-titular-story-bruma.jpg":56720,"templates/foto-titular-story/manada-foto-titular-story-musgo.jpg":54444,"templates/foto-titular-story/manada-foto-titular-story-tierra.jpg":55821,"templates/foto-titular-story/manada-foto-titular-story-fuego.jpg":57923,"templates/foto-titular-story/manada-foto-titular-story-noche.jpg":54577,"templates/taller-circulos-post/manada-taller-circulos-post-noche.jpg":50770,"templates/taller-circulos-post/manada-taller-circulos-post-fuego.jpg":50812,"templates/taller-circulos-post/manada-taller-circulos-post-tierra.jpg":50820,"templates/taller-circulos-post/manada-taller-circulos-post-bruma.jpg":50609,"templates/taller-circulos-post/manada-taller-circulos-post-musgo.jpg":50696,"templates/taller-circulos-post/manada-taller-circulos-post-azul-noche.jpg":50861,"templates/clase-story/manada-clase-story-tierra.jpg":47044,"templates/clase-story/manada-clase-story-musgo.jpg":47363,"templates/clase-story/manada-clase-story-fuego.jpg":47070,"templates/clase-story/manada-clase-story-bruma.jpg":46714,"templates/clase-story/manada-clase-story-noche.jpg":40566,"templates/clase-story/manada-clase-story-azul-noche.jpg":41714,"templates/color-plano-post/manada-color-plano-post-musgo.jpg":51985,"templates/color-plano-post/manada-color-plano-post-bruma.jpg":31364,"templates/color-plano-post/manada-color-plano-post-tierra.jpg":34714,"templates/color-plano-post/manada-color-plano-post-fuego.jpg":49420,"templates/color-plano-post/manada-color-plano-post-azul-noche.jpg":27552,"templates/color-plano-post/manada-color-plano-post-noche.jpg":24862,"templates/taller-foto-story/manada-taller-foto-story-tierra.jpg":63400,"templates/taller-foto-story/manada-taller-foto-story-fuego.jpg":63365,"templates/taller-foto-story/manada-taller-foto-story-azul-noche.jpg":65398,"templates/taller-foto-story/manada-taller-foto-story-musgo.jpg":61017,"templates/taller-foto-story/manada-taller-foto-story-noche.jpg":64198,"templates/taller-foto-story/manada-taller-foto-story-bruma.jpg":60404,"templates/taller-circulos-story/manada-taller-circulos-story-bruma.jpg":62122,"templates/taller-circulos-story/manada-taller-circulos-story-tierra.jpg":63233,"templates/taller-circulos-story/manada-taller-circulos-story-fuego.jpg":63438,"templates/taller-circulos-story/manada-taller-circulos-story-musgo.jpg":63158,"templates/taller-circulos-story/manada-taller-circulos-story-azul-noche.jpg":63891,"templates/taller-circulos-story/manada-taller-circulos-story-noche.jpg":61858,"templates/frase-huella-story/manada-frase-huella-story-noche.jpg":45881,"templates/frase-huella-story/manada-frase-huella-story-azul-noche.jpg":64576,"templates/frase-huella-story/manada-frase-huella-story-bruma.jpg":34397,"templates/frase-huella-story/manada-frase-huella-story-tierra.jpg":47486,"templates/frase-huella-story/manada-frase-huella-story-fuego.jpg":71503,"templates/frase-huella-story/manada-frase-huella-story-musgo.jpg":76114,"templates/clase-post/manada-clase-post-fuego.jpg":36184,"templates/clase-post/manada-clase-post-musgo.jpg":37242,"templates/clase-post/manada-clase-post-tierra.jpg":36024,"templates/clase-post/manada-clase-post-noche.jpg":33276,"templates/clase-post/manada-clase-post-bruma.jpg":37468,"templates/clase-post/manada-clase-post-azul-noche.jpg":29025,"templates/taller-foto-post/manada-taller-foto-post-bruma.jpg":70363,"templates/taller-foto-post/manada-taller-foto-post-tierra.jpg":73025,"templates/carrusel-camino/manada-carrusel-camino-fuego.jpg":129310,"templates/foto-arco-story/manada-foto-arco-story-bruma.jpg":47547,"templates/foto-arco-story/manada-foto-arco-story-azul-noche.jpg":49679,"templates/foto-arco-story/manada-foto-arco-story-tierra.jpg":51154,"templates/foto-arco-story/manada-foto-arco-story-noche.jpg":47613,"templates/foto-arco-story/manada-foto-arco-story-musgo.jpg":65309,"templates/foto-arco-story/manada-foto-arco-story-fuego.jpg":62667,"templates/foto-banda-post/manada-foto-banda-post-tierra.jpg":40545,"templates/foto-banda-post/manada-foto-banda-post-musgo.jpg":46646,"templates/foto-banda-post/manada-foto-banda-post-bruma.jpg":36399,"templates/foto-banda-post/manada-foto-banda-post-fuego.jpg":44732,"templates/foto-banda-post/manada-foto-banda-post-noche.jpg":38556,"templates/foto-banda-post/manada-foto-banda-post-azul-noche.jpg":38474,"manada/principal/manada-principal-blanco.png":117124,"manada/principal/manada-principal-azul-noche.svg":21955,"manada/principal/manada-principal-crema.png":142441,"manada/principal/manada-principal-rojo-tierra.jpg":119949,"manada/principal/manada-principal-verde-musgo.png":142453,"manada/principal/manada-principal-arena.jpg":118743,"manada/principal/manada-principal-negro.jpg":121735,"manada/principal/manada-principal-verde-musgo.jpg":106302,"manada/principal/manada-principal-azul-noche.png":130938,"manada/principal/manada-principal-blanco.jpg":117795,"manada/principal/manada-principal-verde-musgo.svg":21955,"manada/principal/manada-principal-azul-noche.jpg":128583,"manada/principal/manada-principal-crema.jpg":128529,"manada/principal/manada-principal-rojo-tierra.png":142821,"manada/principal/manada-principal-crema.svg":21955,"manada/principal/manada-principal-arena.svg":21955,"manada/principal/manada-principal-negro.png":137553,"manada/principal/manada-principal-rojo-tierra.svg":21955,"manada/principal/manada-principal-arena.png":142661,"manada/principal/manada-principal-blanco.svg":21955,"manada/principal/manada-principal-negro.svg":21955,"manada/isologo/manada-isologo-blanco.svg":11410,"manada/isologo/manada-isologo-arena.png":278866,"manada/isologo/manada-isologo-verde-musgo.jpg":194488,"manada/isologo/manada-isologo-crema.jpg":234831,"manada/isologo/manada-isologo-blanco.png":233115,"manada/isologo/manada-isologo-negro.png":267607,"manada/isologo/manada-isologo-azul-noche.png":258601,"manada/isologo/manada-isologo-crema.png":277575,"manada/isologo/manada-isologo-azul-noche.svg":11410,"manada/isologo/manada-isologo-arena.svg":11410,"manada/isologo/manada-isologo-arena.jpg":218057,"manada/isologo/manada-isologo-azul-noche.jpg":234981,"manada/isologo/manada-isologo-blanco.jpg":217196,"manada/isologo/manada-isologo-rojo-tierra.png":279752,"manada/isologo/manada-isologo-negro.jpg":223742,"manada/isologo/manada-isologo-verde-musgo.svg":11410,"manada/isologo/manada-isologo-negro.svg":11410,"manada/isologo/manada-isologo-rojo-tierra.jpg":219879,"manada/isologo/manada-isologo-crema.svg":11410,"manada/isologo/manada-isologo-rojo-tierra.svg":11410,"manada/isologo/manada-isologo-verde-musgo.png":279672,"manada/huella/manada-huella-blanco.jpg":421247,"manada/huella/manada-huella-negro.svg":10887,"manada/huella/manada-huella-negro.png":566574,"manada/huella/manada-huella-azul-noche.svg":10887,"manada/huella/manada-huella-rojo-tierra.svg":10887,"manada/huella/manada-huella-crema.jpg":458516,"manada/huella/manada-huella-crema.svg":10887,"manada/huella/manada-huella-arena.png":592982,"manada/huella/manada-huella-blanco.svg":10887,"manada/huella/manada-huella-negro.jpg":435068,"manada/huella/manada-huella-verde-musgo.svg":10887,"manada/huella/manada-huella-azul-noche.png":545939,"manada/huella/manada-huella-arena.svg":10887,"manada/huella/manada-huella-crema.png":589071,"manada/huella/manada-huella-verde-musgo.jpg":372690,"manada/huella/manada-huella-arena.jpg":422153,"manada/huella/manada-huella-rojo-tierra.png":594296,"manada/huella/manada-huella-verde-musgo.png":587205,"manada/huella/manada-huella-rojo-tierra.jpg":426358,"manada/huella/manada-huella-blanco.png":481133,"manada/huella/manada-huella-azul-noche.jpg":458671,"manada/wordmark/manada-wordmark-crema.jpg":79983,"manada/wordmark/manada-wordmark-azul-noche.svg":2139,"manada/wordmark/manada-wordmark-negro.jpg":75653,"manada/wordmark/manada-wordmark-arena.jpg":73858,"manada/wordmark/manada-wordmark-rojo-tierra.svg":2139,"manada/wordmark/manada-wordmark-negro.png":80935,"manada/wordmark/manada-wordmark-verde-musgo.png":84016,"manada/wordmark/manada-wordmark-blanco.png":71403,"manada/wordmark/manada-wordmark-verde-musgo.jpg":67017,"manada/wordmark/manada-wordmark-crema.png":83589,"manada/wordmark/manada-wordmark-rojo-tierra.jpg":75825,"manada/wordmark/manada-wordmark-arena.svg":2139,"manada/wordmark/manada-wordmark-negro.svg":2139,"manada/wordmark/manada-wordmark-verde-musgo.svg":2139,"manada/wordmark/manada-wordmark-blanco.svg":2139,"manada/wordmark/manada-wordmark-rojo-tierra.png":84034,"manada/wordmark/manada-wordmark-blanco.jpg":72786,"manada/wordmark/manada-wordmark-arena.png":83923,"manada/wordmark/manada-wordmark-crema.svg":2139,"manada/wordmark/manada-wordmark-azul-noche.jpg":80062,"manada/wordmark/manada-wordmark-azul-noche.png":77714,"manada/apilado/manada-apilado-azul-noche.svg":21835,"manada/apilado/manada-apilado-azul-noche.jpg":363655,"manada/apilado/manada-apilado-arena.jpg":335097,"manada/apilado/manada-apilado-negro.jpg":344574,"manada/apilado/manada-apilado-verde-musgo.svg":21835,"manada/apilado/manada-apilado-negro.png":410713,"manada/apilado/manada-apilado-blanco.png":357407,"manada/apilado/manada-apilado-rojo-tierra.svg":21835,"manada/apilado/manada-apilado-verde-musgo.jpg":298281,"manada/apilado/manada-apilado-blanco.jpg":332488,"manada/apilado/manada-apilado-arena.png":427171,"manada/apilado/manada-apilado-crema.jpg":363566,"manada/apilado/manada-apilado-negro.svg":21835,"manada/apilado/manada-apilado-arena.svg":21835,"manada/apilado/manada-apilado-crema.svg":21835,"manada/apilado/manada-apilado-blanco.svg":21835,"manada/apilado/manada-apilado-rojo-tierra.jpg":339744,"manada/apilado/manada-apilado-crema.png":425107,"manada/apilado/manada-apilado-verde-musgo.png":426155,"manada/apilado/manada-apilado-azul-noche.png":397100,"manada/apilado/manada-apilado-rojo-tierra.png":427961};
+const HEX = {negro:'#05090A',blanco:'#FFFFFF',crema:'#EEE8DF','rojo-tierra':'#773B31','verde-musgo':'#556355',arena:'#D9D4CA',vino:'#5E3023','azul-noche':'#001524'};
+const NAME = {negro:'Negro',blanco:'Blanco',crema:'Crema','rojo-tierra':'Rojo tierra','verde-musgo':'Verde musgo',arena:'Arena',vino:'Vino','azul-noche':'Azul noche'};
+const BG = {negro:'crema',blanco:'negro',crema:'azul-noche','rojo-tierra':'crema','verde-musgo':'crema',arena:'negro',vino:'crema','azul-noche':'crema'};
+const MC = ['negro','blanco','crema','rojo-tierra','verde-musgo','arena','azul-noche'];
+const SC = ['negro','blanco'];
+const MANADA = [
+  {id:'principal',t:'Principal',d:'Huella + MANADA + Disciplinas conectadas. Es la versión preferida: usala siempre que haya lugar.',wide:1},
+  {id:'apilado',t:'Apilado',d:'MN / DA + huella + bajada. Para formatos cuadrados o verticales.'},
+  {id:'isologo',t:'Isologo',d:'M + huella. Para espacios chicos y avatares, cuando la marca ya está presente.'},
+  {id:'wordmark',t:'Wordmark',d:'MANADA solo. Para tamaños chicos, donde la bajada no se lee.'},
+  {id:'huella',t:'Huella',d:'El símbolo solo. Es un recurso gráfico para fondos y detalles; no reemplaza al logo.'}];
+const SUBS = [{id:'raza',t:'RAZA'},{id:'pdm',t:'PDM · Parada de manos'},{id:'cuerpo-presente',t:'Cuerpo presente'},{id:'hkb',t:'HKB'}];
+const kb = n => n>=1048576 ? (n/1048576).toFixed(1).replace('.',',')+' MB' : Math.max(1,Math.round(n/1024))+' KB';
+const path = (dir,name,ext) => `assets/${dir}/${name}.${ext}`;
+
+function card(group, item, colors, prefix){
+  const dir = `${group}/${item.id}`;
+  return `<article class="card${item.wide?' wide':''}" data-dir="${dir}" data-prefix="${prefix}">
+    <div class="prev"><img alt="${item.t} en ${NAME[colors[0]].toLowerCase()}"></div>
+    <div class="body"><h3>${item.t}</h3>${item.d?`<p>${item.d}</p>`:''}
+      <div class="chips" role="group" aria-label="Color de ${item.t}">${colors.map((c,i)=>`<button type="button" class="chip" data-c="${c}" aria-pressed="${i===0}"><i style="background:${HEX[c]}"></i>${NAME[c]}</button>`).join('')}</div>
+      <div class="dl">${['svg','png','jpg'].map(e=>`<a class="btn" data-dl data-ext="${e}" download>${e.toUpperCase()} <small></small></a>`).join('')}</div>
+    </div></article>`;
+}
+function setColor(el, c){
+  const dir = el.dataset.dir, name = `${el.dataset.prefix}-${c}`;
+  el.querySelector('.prev').style.background = HEX[BG[c]];
+  const img = el.querySelector('.prev img');
+  img.src = path(dir,name,'svg'); img.alt = img.alt.replace(/ en .*$/, ' en '+NAME[c].toLowerCase());
+  el.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.c===c)));
+  el.querySelectorAll('[data-ext]').forEach(a=>{
+    const p = path(dir,name,a.dataset.ext); a.href = p; a.setAttribute('download', `${name}.${a.dataset.ext}`);
+    a.querySelector('small').textContent = kb(SIZES[p.slice(7)]||0);
+  });
+}
+const mEl = document.getElementById('manada'), sEl = document.getElementById('subs');
+mEl.innerHTML = MANADA.map(i=>card('manada',i,MC,'manada-'+i.id)).join('');
+sEl.innerHTML = SUBS.map(i=>card('disciplinas',i,SC,i.id)).join('');
+document.querySelectorAll('.card').forEach(el=>setColor(el, el.querySelector('.chip').dataset.c));
+document.addEventListener('click', e=>{
+  const chip = e.target.closest('.chip'); if (chip && !chip.closest('.tcard')) setColor(chip.closest('.card'), chip.dataset.c);
+});
+const groupFiles = g => Object.keys(SIZES).filter(k=>k.startsWith(g+'/'));
+document.querySelectorAll('.zips small').forEach(s=>{ s.textContent = s.textContent.replace(/\{\{(.+?)\}\}/, (_,g)=>kb(groupFiles(g).reduce((n,k)=>n+SIZES[k],0)*.95)); });
+
+const rgb = h => [1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(', ');
+const lum = h => { const [r,g,b]=[1,3,5].map(i=>{const v=parseInt(h.slice(i,i+2),16)/255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4}); return .2126*r+.7152*g+.0722*b; };
+const MAIN = [['Crema','#EEE8DF','Fondos claros y texto sobre fondos oscuros'],['Negro','#05090A','Texto principal y fondo de la paleta Noche'],['Verde musgo','#556355','Fondo de la paleta Musgo y acento de Bruma'],['Rojo tierra','#773B31','Fondo de la paleta Fuego y acento de Tierra y Noche'],['Arena','#D9D4CA','Fondo de la paleta Tierra y acento de Musgo y Fuego'],['Niebla','#E0E9E9','Fondo de la paleta Bruma'],['Piedra','#646464','Placeholders y textos secundarios'],['Blanco','#FFFFFF','Texto y logo sobre fotos']];
+const SEC = [['Azul noche','#001524','Fondo de la paleta Azul noche, en talleres y carruseles'],['Trigo','#D6CC99','Acento de Azul noche y brillo de los degradés'],['Ocre','#FFE299','Brillo cálido de los degradés desenfocados'],['Vino','#5E3023','Logos de disciplinas y texto oscuro sobre fotos claras']];
+const COPY_ICON = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+const sw = ([n,h,u]) => `<button type="button" class="sw" data-hex="${h}" style="background:${h};color:${lum(h)>.3?'#05090A':'#EEE8DF'}"><b>${n}</b><span>${h}<br>RGB ${rgb(h)}<br><em>${u}</em><br><span class="cp" aria-hidden="true">${COPY_ICON} Copiar</span></span></button>`;
+document.getElementById('main-pal').innerHTML = MAIN.map(sw).join('');
+document.getElementById('sec-pal').innerHTML = SEC.map(sw).join('');
+const RAZA = [['Negro','#05090A','Fondo y texto'],['Crema','#EEE8DF','Fondo claro y texto sobre oscuro'],['Ocre','#FFE299','Acento cálido'],['#40000B','#40000B','Rojo oscuro de RAZA'],['#F3EAE3','#F3EAE3','Claro de RAZA']];
+document.getElementById('raza-pal').innerHTML = RAZA.map(sw).join('');
+
+const H2 = {...HEX, trigo:'#D6CC99', niebla:'#E0E9E9', piedra:'#646464'};
+const N2 = {...NAME, trigo:'Trigo', niebla:'Niebla', piedra:'Piedra'};
+const PALS = [
+  ['Tierra','La más cálida y clara. Posts informativos y calendarios.','arena','negro','rojo-tierra','crema'],
+  ['Bruma','Clara y fresca, con acento verde.','niebla','negro','verde-musgo','crema'],
+  ['Musgo','Fondo verde con texto crema.','verde-musgo','crema','arena','niebla'],
+  ['Noche','Oscura, con acento rojo tierra.','negro','crema','rojo-tierra','piedra'],
+  ['Fuego','Fondo rojo tierra, la más intensa.','rojo-tierra','crema','arena','negro'],
+  ['Azul noche','Talleres y carruseles.','azul-noche','crema','trigo','niebla']];
+document.getElementById('pals').innerHTML = PALS.map(([n,d,bg,fg,ac,su])=>`<div class="pal" style="background:${H2[bg]};color:${H2[fg]}"><img src="assets/manada/isologo/manada-isologo-${fg}.svg" alt="Isologo en ${N2[fg].toLowerCase()} sobre ${N2[bg].toLowerCase()}"><div><h4>${n}</h4><ul>${[['Fondo',bg],['Texto',fg],['Acento',ac],['Suave',su]].map(([r,c])=>`<li><button type="button" data-hex="${H2[c]}" aria-label="Copiar ${N2[c]} ${H2[c]}"><i style="background:${H2[c]}"></i>${r}: ${N2[c]}</button></li>`).join('')}</ul></div></div>`).join('');
+
+const PALNAME = {tierra:'Tierra',bruma:'Bruma',musgo:'Musgo',noche:'Noche',fuego:'Fuego','azul-noche':'Azul noche'};
+const PALBG = {tierra:'#D9D4CA',bruma:'#E0E9E9',musgo:'#556355',noche:'#05090A',fuego:'#773B31','azul-noche':'#001524'};
+const ALLP = Object.keys(PALNAME);
+const FMT = {post:['Post 4:5',368,460],story:['Story 9:16',368,654],big:['Post 4:5',810,1013],car:['Carrusel 4:5',810,1013]};
+const TCATS = [
+  ['talleres','Talleres','Talleres y eventos con fecha, horario e instructor.',[
+    ['taller-circulos-post','Taller · círculos','post','Fondo con la «a» desenfocada, una foto en cinco círculos, huella blanca, título escalonado, fecha y «por INSTRUCTOR».'],
+    ['taller-circulos-story','Taller · círculos','story','La misma pieza en 9:16, con el contenido dentro de la zona segura de Instagram.'],
+    ['taller-foto-post','Taller · foto','big','Foto de fondo, la «a» en trazo, título, día y hora y wordmark.',['tierra','bruma']],
+    ['taller-foto-story','Taller · foto','story','La misma estructura en 9:16: foto de fondo, la «a», título, día y hora.']]],
+  ['clases','Clases','Clases regulares: disciplina, días y horarios.',[
+    ['clase-post','Clase','post','Foto con degradé desenfocado, datos con línea vertical y la @cuenta girada.'],
+    ['clase-story','Clase','story','La misma pieza en 9:16.']]],
+  ['frases','Frases y contenido','Horarios, frases y contenido de la comunidad.',[
+    ['foto-titular-post','Foto con titular','post','Foto de fondo con degradé, dato en mono, titular, bajada y wordmark.'],
+    ['color-plano-post','Color plano','post','Titular y bajada sobre el color de la paleta, con línea, dato y wordmark abajo.'],
+    ['foto-banda-post','Foto y banda de color','post','Foto arriba y banda de la paleta con titular, bajada, llamado e isologo.'],
+    ['foto-titular-story','Foto con titular y botón','story','Titular centrado, bajada, botón de llamado y wordmark.'],
+    ['foto-arco-story','Foto en arco','story','Foto dentro de un arco con borde, titular y wordmark.'],
+    ['frase-huella-story','Frase con huella','story','Frase centrada sobre las líneas de la huella, con el isologo abajo.']]],
+  ['carruseles','Carruseles','Contenido en varios slides.',[
+    ['carrusel-camino','Carrusel Camino','car','Portada con foto, titular en contorno y el camino crema que cruza al slide siguiente.',['fuego']]]]];
+const tpath = (slug,p) => `assets/templates/${slug}/manada-${slug}-${p}.jpg`;
+function tcard([slug,t,f,d,pals]){
+  pals = pals || ALLP; const [fl,w,h] = FMT[f];
+  return `<article class="card tcard" data-slug="${slug}" data-t="${t}">
+    <div class="prev"><img width="${w}" height="${h}" loading="lazy" alt=""></div>
+    <div class="body"><span class="fmt">${fl}</span><h3>${t}</h3><p>${d}</p>
+      ${pals.length>1?`<div class="chips" role="group" aria-label="Paleta de ${t}">${pals.map((p,i)=>`<button type="button" class="chip" data-p="${p}" aria-pressed="${i===0}"><i style="background:${PALBG[p]}"></i>${PALNAME[p]}</button>`).join('')}</div>`:`<p class="meta">Paleta ${PALNAME[pals[0]]}</p>`}
+      <div class="dl"><a class="btn" data-dl data-ext="jpg" download>JPG <small></small></a>${pals.length>1?`<button type="button" class="btn" data-zip="templates/${slug}" data-name="manada-template-${slug}.zip">${pals.length} paletas · ZIP <small>${kb(groupFiles('templates/'+slug).reduce((n,k)=>n+SIZES[k],0))}</small></button>`:''}</div>
+    </div></article>`;
+}
+function setTpl(el, p){
+  const slug = el.dataset.slug, src = tpath(slug,p), img = el.querySelector('.prev img'), a = el.querySelector('[data-ext]');
+  img.src = src; img.alt = `Template ${el.dataset.t} en paleta ${PALNAME[p]}`;
+  a.href = src; a.setAttribute('download', src.split('/').pop()); a.querySelector('small').textContent = kb(SIZES[src.slice(7)]||0);
+  el.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.p===p)));
+}
+document.getElementById('cats').innerHTML = TCATS.map(([id,n,,items])=>`<a href="#t-${id}">${n} <span>${items.length}</span></a>`).join('');
+document.getElementById('tcats').innerHTML = TCATS.map(([id,n,d,items])=>`<div class="tcat" id="t-${id}"><h3>${n}</h3><p>${d}</p><div class="tgrid">${items.map(tcard).join('')}</div></div>`).join('');
+TCATS.forEach(([,,,items])=>items.forEach(it=>setTpl(document.querySelector(`.tcard[data-slug="${it[0]}"]`), (it[4]||ALLP)[0])));
+document.addEventListener('click', e=>{ const c = e.target.closest('.tcard .chip'); if (c) setTpl(c.closest('.tcard'), c.dataset.p); });
+
+const CLASSES = [
+  ['.display','PP Neue Montreal Bold','200','Palabra destacada en stories y afiches'],
+  ['.h1','PP Neue Montreal Bold','104','Titular principal de posts y portadas'],
+  ['.h2','PP Neue Montreal Medium','64','Subtítulos, nombres y secciones'],
+  ['.h3','PP Neue Montreal Book','80','Líneas que acompañan al destacado'],
+  ['.lead','PP Neue Montreal Medium','40','Bajadas y frases cortas'],
+  ['.body','PP Neue Montreal Book','30','Textos de carrusel y descripciones'],
+  ['.label','PP Neue Montreal Book','20','Header de piezas: chip, @manada y año'],
+  ['.mono','DM Mono Medium','18','Fechas, horarios y numeración'],
+  ['.serif','Instrument Serif','103','Frases editoriales'],
+  ['.script','Segoe Script Bold','34','Frases a mano sobre fotos'],
+  ['.clash','Clash Display Medium','99','Títulos de talleres y eventos (primera línea)'],
+  ['.clash-sub','Clash Display Light','50','Bajada de talleres y eventos'],
+  ['.fecha','PP Neue Montreal Book','80','Día, fecha y hora grandes'],
+  ['.titulo-grande','PP Neue Montreal Bold','129','Portada de carrusel, en contorno'],
+  ['.dato','PP Neue Montreal Bold','35','Días y horarios de clases']];
+document.getElementById('classes').innerHTML = CLASSES.map(r=>`<tr>${r.map((c,i)=>`<td${i===2?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('');
+
+const STK = [
+  ['sticker-manada-personajes','MANADA con la manada','Los cuatro personajes entrenando sobre el wordmark y @manada.dc.'],
+  ['sticker-disciplinas-conectadas','MANADA Disciplinas conectadas','El nombre y la bajada en tres líneas, con la última en itálica.']];
+document.getElementById('stk').innerHTML = STK.map(([f,t,d])=>`<article class="card stk"><div class="prev"><img src="assets/stickers/${f}.svg" alt="Sticker ${t}"></div><div class="body"><h3>${t}</h3><p>${d}</p><div class="dl">${['svg','png'].map(e=>`<a class="btn" data-dl href="assets/stickers/${f}.${e}" download="manada-${f}.${e}">${e.toUpperCase()} <small>${kb(SIZES['stickers/'+f+'.'+e]||0)}</small></a>`).join('')}</div></div></article>`).join('');
+
+const QUOTES = [
+  ['Generamos la comunidad de movimiento más comprometida de Buenos Aires.','Manual de marca','dark'],
+  ['Disciplinas conectadas','Bajada del logo','upper'],
+  ['The movement of the beast','Stickers MANADA','musgo upper'],
+  ['La huella de manada','Manual de marca',''],
+  ['Entrená tu instinto','Piezas de RAZA','fuego'],
+  ['Disciplinas conectadas · Manada Club','Stickers MANADA','upper']];
+document.getElementById('quotes').innerHTML = QUOTES.map(([q,src,cls])=>`<button type="button" class="quote ${cls}" data-copy="${q}"><q>${q}</q><span><span>${src}</span><span class="cp">${COPY_ICON} Copiar</span></span></button>`).join('');
+
+const W = 'assets/manada/principal/manada-principal-negro.svg';
+const WRONG = [['No lo estires ni lo deformes','transform:scaleX(1.45) scaleY(.8)'],['No lo rotes','transform:rotate(-14deg)'],['No le agregues sombras ni efectos','filter:drop-shadow(6px 6px 3px rgba(0,0,0,.55))'],['No lo cambies a colores fuera de la paleta','filter:invert(40%) sepia(90%) saturate(2000%) hue-rotate(160deg)'],['No lo pongas dentro de contenedores','background:#fff;padding:14px;border:3px solid #05090A;border-radius:14px;box-sizing:content-box;width:50%'],['No lo uses sobre fondos sin contraste','opacity:.18']];
+document.getElementById('wrong').innerHTML = WRONG.map(([t,s])=>`<figure><div class="stage"><img src="${W}" alt="" style="${s}"></div><figcaption>${t}</figcaption></figure>`).join('');
+
+const toast = document.getElementById('toast'); let tt;
+function say(msg, link){ toast.textContent = msg; if (link){ const a=document.createElement('a'); a.href=link; a.target='_blank'; a.rel='noopener'; a.textContent=' Abrir archivo'; toast.append(a); } toast.hidden=false; clearTimeout(tt); tt=setTimeout(()=>toast.hidden=true, link?9000:3200); }
+
+// Copy with one click: Clipboard API, else a hidden textarea (older browsers, embedded pages).
+async function copy(text){
+  try{ await navigator.clipboard.writeText(text); return true; }catch{}
+  const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly',''); t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+  document.body.append(t); t.select(); let ok = false; try{ ok = document.execCommand('copy'); }catch{} t.remove(); return ok;
+}
+document.addEventListener('click', async e=>{
+  const s = e.target.closest('[data-hex],[data-copy]'); if (!s) return;
+  const text = s.dataset.hex || s.dataset.copy;
+  say(await copy(text) ? `Copiado: ${text}` : `No se pudo copiar. ${text}`);
+});
+
+let dl = null, ready = false;
+(async()=>{ try{ dl = await window.claude?.use?.('downloads') ?? null; }catch{ dl = null; } ready = true; })();
+const inClaude = !!window.claude;
+const isFile = location.protocol === 'file:';
+if (isFile) document.getElementById('filenote').hidden = false;
+document.addEventListener('click', async e=>{
+  const b = e.target.closest('[data-zip]'); if (!b || b.disabled) return;
+  const g = b.dataset.zip, files = groupFiles(g), name = b.dataset.name || (g==='manada' ? 'manada-logos.zip' : 'manada-disciplinas-logos.zip');
+  const inZip = f => b.dataset.folder ? b.dataset.folder + f.slice(g.length) : f;
+  if (isFile){ say('Desde tu computadora no se arma el ZIP: los archivos ya están en la carpeta assets.'); return; }
+  if (!window.JSZip){ say('No se pudo armar el ZIP. Bajá los archivos de a uno.'); return; }
+  if (inClaude && !dl){ say(ready ? 'La descarga directa no está disponible acá.' : 'Preparando la descarga, probá de nuevo en un momento.'); return; }
+  const label = b.innerHTML; b.disabled = true;
+  try{
+    const zip = new JSZip(); let done = 0;
+    await Promise.all(files.map(async f=>{ const r = await fetch('assets/'+f); if (!r.ok) throw new Error(f); zip.file(inZip(f), await r.blob()); done++; b.firstChild.textContent = `Armando ZIP ${Math.round(done/files.length*100)}% `; }));
+    const blob = await zip.generateAsync({type:'blob'});
+    if (dl){ await dl.save({filename:name, data:blob}); say(`Descargado ${name}`); }
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 4000); }
+  }catch(err){
+    if (err?.code === 'declined') {} else if (err?.code === 'rate_limited') say('Hay otra descarga esperando confirmación.'); else say('No se pudo armar el ZIP.');
+  }finally{ b.innerHTML = label; b.disabled = false; }
+});
+document.addEventListener('click', async e=>{
+  const a = e.target.closest('a[data-dl]'); if (!a || !inClaude) return;
+  e.preventDefault();
+  const href = a.getAttribute('href'), filename = a.getAttribute('download') || href.split('/').pop();
+  if (!dl){ say(ready ? 'La descarga directa no está disponible acá.' : 'Preparando la descarga, probá de nuevo en un momento.', ready ? href : null); return; }
+  try{
+    const blob = await (await fetch(href)).blob();
+    await dl.save({filename, data: blob});
+    say(`Descargado ${filename}`);
+  }catch(err){
+    if (err?.code === 'declined') return;
+    if (err?.code === 'rate_limited') { say('Hay otra descarga esperando confirmación.'); return; }
+    say('No se pudo descargar.', href);
+  }
+});
+}
+</script>
+</body></html>
