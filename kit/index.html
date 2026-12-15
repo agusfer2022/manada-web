@@ -175,7 +175,7 @@ footer p{margin:0;color:rgba(238,232,223,.72);font-size:15px}
   </div>
 </header>
 
-<div class="filenote" id="filenote" hidden><div class="wrap"><b>Abriste el kit desde tu computadora.</b> Así el navegador no deja usar los botones de descarga: los archivos ya están en la carpeta <code>assets</code>, ordenados igual que en esta página. Para que los botones funcionen, subí la carpeta completa a un hosting.</div></div>
+<div class="filenote" id="filenote" hidden><div class="wrap"><b>Abriste el kit desde tu computadora.</b> Los ZIP se descargan directo. Los botones SVG, PNG y JPG abren el archivo en una pestaña nueva: guardalo con clic derecho, «Guardar imagen como». Todos los archivos también están en la carpeta <code>assets</code>, ordenados igual que en esta página.</div></div>
 <main>
 <section class="band" id="concepto">
   <div class="wrap">
@@ -412,8 +412,8 @@ const PALS = [
   ['Azul noche','Talleres y carruseles.','azul-noche','crema','trigo','niebla']];
 document.getElementById('pals').innerHTML = PALS.map(([n,d,bg,fg,ac,su])=>`<div class="pal" style="background:${H2[bg]};color:${H2[fg]}"><img src="assets/manada/isologo/manada-isologo-${fg}.svg" alt="Isologo en ${N2[fg].toLowerCase()} sobre ${N2[bg].toLowerCase()}"><div><h4>${n}</h4><ul>${[['Fondo',bg],['Texto',fg],['Acento',ac],['Suave',su]].map(([r,c])=>`<li><button type="button" data-hex="${H2[c]}" aria-label="Copiar ${N2[c]} ${H2[c]}"><i style="background:${H2[c]}"></i>${r}: ${N2[c]}</button></li>`).join('')}</ul></div></div>`).join('');
 
-const PALNAME = {tierra:'Tierra',bruma:'Bruma',musgo:'Musgo',noche:'Noche',fuego:'Fuego','azul-noche':'Azul noche','tierra-ocre':'Rojo tierra y ocre','musgo-ocre':'Verde musgo y ocre','blanco-negro':'Blanco y negro','azul-trigo':'Azul noche y trigo'};
-const PALBG = {tierra:'#D9D4CA',bruma:'#E0E9E9',musgo:'#556355',noche:'#05090A',fuego:'#773B31','azul-noche':'#001524','tierra-ocre':'linear-gradient(135deg,#773B31 50%,#FFE299)','musgo-ocre':'linear-gradient(135deg,#556355 50%,#FFE299)','blanco-negro':'linear-gradient(135deg,#FFFFFF 50%,#05090A)','azul-trigo':'linear-gradient(135deg,#001524 50%,#D6CC99)'};
+const PALNAME = {tierra:'Tierra',bruma:'Bruma',musgo:'Musgo',noche:'Noche',fuego:'Fuego','azul-noche':'Azul noche'};
+const PALBG = {tierra:'#D9D4CA',bruma:'#E0E9E9',musgo:'#556355',noche:'#05090A',fuego:'#773B31','azul-noche':'#001524'};
 const ALLP = Object.keys(PALNAME);
 const FMT = {post:['Post 4:5',368,460],story:['Story 9:16',368,654],big:['Post 4:5',810,1013],car:['Carrusel 4:5',810,1013]};
 const TCATS = [
@@ -517,7 +517,7 @@ document.addEventListener('click', async e=>{
   const b = e.target.closest('[data-zip]'); if (!b || b.disabled) return;
   const g = b.dataset.zip, files = groupFiles(g), name = b.dataset.name || (g==='manada' ? 'manada-logos.zip' : 'manada-disciplinas-logos.zip');
   const inZip = f => b.dataset.folder ? b.dataset.folder + f.slice(g.length) : f;
-  if (isFile){ say('Desde tu computadora no se arma el ZIP: los archivos ya están en la carpeta assets.'); return; }
+  if (isFile){ const a = document.createElement('a'); a.href = 'assets/zips/' + name; a.download = name; document.body.appendChild(a); a.click(); a.remove(); say(`Descargando ${name}`); return; }
   if (!window.JSZip){ say('No se pudo armar el ZIP. Bajá los archivos de a uno.'); return; }
   if (inClaude && !dl){ say(ready ? 'La descarga directa no está disponible acá.' : 'Preparando la descarga, probá de nuevo en un momento.'); return; }
   const label = b.innerHTML; b.disabled = true;
@@ -532,7 +532,9 @@ document.addEventListener('click', async e=>{
   }finally{ b.innerHTML = label; b.disabled = false; }
 });
 document.addEventListener('click', async e=>{
-  const a = e.target.closest('a[data-dl]'); if (!a || !inClaude) return;
+  const a = e.target.closest('a[data-dl]'); if (!a) return;
+  if (isFile){ e.preventDefault(); window.open(a.href, '_blank'); return; }
+  if (!inClaude) return;
   e.preventDefault();
   const href = a.getAttribute('href'), filename = a.getAttribute('download') || href.split('/').pop();
   if (!dl){ say(ready ? 'La descarga directa no está disponible acá.' : 'Preparando la descarga, probá de nuevo en un momento.', ready ? href : null); return; }
